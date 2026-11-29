@@ -236,6 +236,7 @@ This is a curated list of autonomous agents and developer tools powered by LLM.
 
 - [ALCE](https://github.com/princeton-nlp/ALCE) - Enabling Large Language Models to Generate Text with Citations.
 - [Langchain-Chatchat](https://github.com/chatchat-space/Langchain-Chatchat) - Local knowledge based LLM (like ChatGLM) QA app with langchain.
+- [Off Grid AI Desktop](https://github.com/off-grid-ai/OGAD) - Desktop app for macOS, Windows and Linux that chats with local models and searches your files on-device, with MCP tools and an OpenAI-compatible local API. Open source core (AGPL-3.0).
 - [PDFTriage](https://arxiv.org/abs/2309.08872) - Question Answering over Long, Structured Documents.
 - [Robby-chatbot](https://github.com/yvann-hub/Robby-chatbot) - AI chatbot 🤖 for chat with CSV, PDF, TXT files 📄 and YTB videos 🎥 | using Langchain🦜 | OpenAI | Streamlit ⚡
 - [Verba](https://github.com/weaviate/Verba) - Retrieval Augmented Generation (RAG) chatbot powered by Weaviate.

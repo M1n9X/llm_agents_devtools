@@ -319,6 +319,8 @@ This is a curated list of autonomous agents and developer tools powered by LLM.
 - [gpt-researcher](https://github.com/assafelovic/gpt-researcher) - GPT based autonomous agent that does online comprehensive research on any given topic.
 - [qlib](https://github.com/microsoft/qlib) - An AI-oriented quantitative investment platform that aims to realize the potential, empower research, and create value using AI technologies in quantitative investment, from exploring ideas to implementing productions.
 - [Agon](https://github.com/AutoResearch-Factory/Agon) - Autonomous research system built on Prompt Economy, scaling scientist/coder/auditor loops across more than ten domains.
+- [AgonAlpha](https://github.com/AutoResearch-Factory/AgonAlpha) - Multi-agent system that mines quant alpha factors, with an adversarial reviewer that reruns each evaluation and can veto it. 17 of 60 WorldQuant BRAIN submissions reached SPECTACULAR.
+- [AutoSR](https://github.com/AutoResearch-Factory/AutoSR) - Claude Code plugin for symbolic regression, where proposer and reviewer agents search over research states. It recovered three cp3-bench equations that no published system had solved.
 
 ## Security
 

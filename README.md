@@ -324,6 +324,7 @@ This is a curated list of autonomous agents and developer tools powered by LLM.
 
 - [NeMo-Guardrails](https://github.com/NVIDIA/NeMo-Guardrails) - An open-source toolkit for easily adding programmable guardrails to LLM-based conversational systems.
 - [guardrails](https://github.com/ShreyaR/guardrails) - An open-source Python package for specifying structure and type, validating and correcting the outputs of large language models (LLMs).
+- [AutoCat](https://autocatsol.com) - Solana token risk screening for LLM agents: one call returns price, liquidity, mint and freeze authority, top holders, LP lock status and the RugCheck score for a token mint, as an MCP server or a web page.
 
 ## Shell Assistants
 

@@ -235,6 +235,7 @@ This is a curated list of autonomous agents and developer tools powered by LLM.
 ## Knowledge Bases
 
 - [ALCE](https://github.com/princeton-nlp/ALCE) - Enabling Large Language Models to Generate Text with Citations.
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) - Open 15-language medical knowledge base and graph API paired with a zero-auth Streamable HTTP Remote MCP server, 5 installable `SKILL.md` clinical/nutrition skills, and 16 free WHO Asia-Pacific calculators.
 - [Langchain-Chatchat](https://github.com/chatchat-space/Langchain-Chatchat) - Local knowledge based LLM (like ChatGLM) QA app with langchain.
 - [Off Grid AI Desktop](https://github.com/off-grid-ai/OGAD) - Desktop app for macOS, Windows and Linux that chats with local models and searches your files on-device, with MCP tools and an OpenAI-compatible local API. Open source core (AGPL-3.0).
 - [PDFTriage](https://arxiv.org/abs/2309.08872) - Question Answering over Long, Structured Documents.

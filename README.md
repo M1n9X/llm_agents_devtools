@@ -195,6 +195,8 @@ This is a curated list of autonomous agents and developer tools powered by LLM.
 - [ClawBench](https://github.com/TIGER-AI-Lab/ClawBench) - A benchmark and harness for evaluating AI web agents on 283 real-world tasks across live websites with replayable execution traces.
 - [GPT-Fathom](https://arxiv.org/abs/2309.16583) - Benchmarking Large Language Models to Decipher the Evolutionary Path towards GPT-4 and Beyond.
 - [InstructEval](https://github.com/princeton-nlp/InstructEval) - Evaluation suite for the systematic evaluation of instruction selection methods.
+- [PerspectiveGap](https://github.com/WhymustIhaveaname/PerspectiveGap) - PerspectiveGap is the first benchmark for multi-agent orchestration prompt writing. It tests 33 commercial models on 110 scenarios across 10 loop topologies.
+- [SciPIvot](https://github.com/AutoResearch-Factory/SciPIvot) - Benchmark of 248 research-judgment cases from real corrections that senior researchers made to LLM agents. Four of five frontier models score below chance.
 - [SmartPlay](https://github.com/microsoft/SmartPlay) - A benchmark for Large Language Models (LLMs). It is designed to be easy to use, and to provide a wide variety of games to test agents on.
 - [YYLO Benchmark](https://github.com/yylo-dev/yylo-benchmark) - Longitudinal evaluation and immutable evidence for agent runs: task prompts execute in private fresh-repository attempt workspaces, judged by deterministic commands and configurable LLM judges, with receipts, manifests, and provenance hashes retained as evidence.
 - [instruct-eval](https://github.com/declare-lab/instruct-eval) - Quantitatively evaluate instruction-tuned models such as Alpaca and Flan-T5 on held-out tasks.

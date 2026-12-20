@@ -54,6 +54,7 @@ This is a curated list of autonomous agents and developer tools powered by LLM.
 - [Second.dev](https://www.second.dev/) — A platform for adding features to full-stack apps.
 - [ShortGPT](https://github.com/RayVentura/ShortGPT) - Experimental AI framework for automated short/video content creation.
 - [Smol Developer](https://github.com/smol-ai/developer) — CLI agent that generates a repository from a prompt. Uses OpenAI and Anthropic.
+- [SpokesX](https://www.spokesx.com/) - Brand-scoped short-form video marketing agent that plans campaign angles, drafts spoken scripts, renders 9:16 and 16:9 talking-head videos with reusable AI spokesperson actors, and runs pre-publish claim and synthetic-media disclosure checks.
 - [Teenage-AGI](https://github.com/seanpixel/Teenage-AGI) - Use OpenAI and Pinecone to Give memory to an AI agent and also allows it to "think" before making an action (outputting text)
 - [Transformers Agent](https://huggingface.co/docs/transformers/transformers_agents) - HuggingFace Transformers Agent offer a natural language API built on transformers and a curated set of tools. An agent interprets user natural language input & use tools to fulfil the user request.
 - [WebArena](https://github.com/web-arena-x/webarena) - A Realistic Web Environment for Building Autonomous Agents.

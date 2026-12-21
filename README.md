@@ -104,6 +104,7 @@ This is a curated list of autonomous agents and developer tools powered by LLM.
 ## App Generators
 
 - [A7s Builder](https://github.com/A7s-AI/a7s-builder) - MIT-licensed, agent-native full-stack AI app generator and SaaS starter for Cloudflare (TanStack Start, Workers, D1, R2, Containers, and the official `cf` CLI) built for Codex, Orca, Claude Code, and Antigravity — scaffolds Docker-free local previews, multi-gateway billing, bilingual admin/MCP control planes, and 8-language UI.
+- [Seele AI](https://www.seeles.ai/) - Generates playable games from prompts, with an editor for adjusting level layouts and a shareable web build for playtesting.
 - [DESIGN:OS CLI](https://github.com/jangtrinh/design-os) - Free design CLI and agent skills for Claude Code, Codex and Gemini CLI: describe a UI in plain words, get web or SwiftUI code that only counts as done after deterministic taste and accessibility gates pass. Source-available (PolyForm Shield).
 - [GPT Pilot](https://github.com/Pythagora-io/gpt-pilot) - Code out the entire app as you oversee the code being written.
 - [Literally anything](https://literallyanything.io) - HTML and JavaScript web app generator.

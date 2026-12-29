@@ -176,6 +176,7 @@ This is a curated list of autonomous agents and developer tools powered by LLM.
 - [AgentVerse](https://github.com/OpenBMB/AgentVerse) - A flexible framework that simplifies the process of building custom multi-agent environments for large language models (LLMs).
 - [ChatArena](https://github.com/chatarena/chatarena) - A Multi-Agent Language Game Environments for LLMs. The goal is to develop communication and collaboration capabilities of AIs.
 - [ChatDev](https://github.com/OpenBMB/ChatDev) - Create Customized Software using Natural Language Idea (through Multi-Agent Collaboration)
+- [Elastra](https://github.com/WhymustIhaveaname/elastra) - MuJoCo simulation of elastic surfaces such as mattresses and trampolines, for training robot policies ([paper](https://arxiv.org/abs/2611.15112)).
 - [GPTeam](https://github.com/101dotxyz/GPTeam) - An open-source multi-agent simulation.
 - [Generative Agents](https://github.com/joonspk-research/generative_agents) - Interactive Simulacra of Human Behavior.
 - [GeniA](https://github.com/genia-dev/GeniA) - Your Engineering Gen AI Team member 🧬🤖💻

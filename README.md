@@ -284,6 +284,7 @@ This is a curated list of autonomous agents and developer tools powered by LLM.
 - [Code Review GPT](https://github.com/mattzcarey/code-review-gpt) — An open source tool for reviewing PRs. Works as GitHub action, Gitlab CLI or locally.
 - [CodeRabbit](https://coderabbit.ai/) — Customizable CI to add summaries and code suggestions to PRs.
 - [Codeium PR Agent](https://github.com/Codium-ai/pr-agent) — Open source tool for automated code reviews.
+- [Depot Review Agents](https://depot.dev/docs/review-agents/overview) — Code review agents that follow your own instructions, run in a sandbox and post results as GitHub checks.
 - [Nova](https://www.trynova.ai/) - CI bot to add actions such as summaries and tests to new PRs.
 - [Sweep](https://github.com/sweepai/sweep) — AI junior dev: GitHub integration to generate, test, and self-review pull requests from issues.
 

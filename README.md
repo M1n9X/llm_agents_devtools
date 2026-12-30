@@ -353,6 +353,7 @@ This is a curated list of autonomous agents and developer tools powered by LLM.
 - [Metaphor](https://metaphor.systems/) - A search engine designed from scratch using AI.
 - [PandasAI](https://github.com/gventuri/pandas-ai) - A Python library that integrates generative artificial intelligence capabilities into pandas, making dataframes conversational.
 - [Perplexity](https://www.perplexity.ai/) - Unlock the power of knowledge with information discovery and sharing.
+- [SocialScrape](https://socialscrape.dev) - API and hosted MCP server that lets agents search social platforms and read posts, comments, profiles and video transcripts as JSON.
 
 ## Training & Deployment
 

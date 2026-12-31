@@ -262,6 +262,7 @@ This is a curated list of autonomous agents and developer tools powered by LLM.
 - [LLMStack](https://github.com/trypromptly/LLMStack) - No-code platform to build generative AI apps, chatbots and agents with your data.
 - [LocalAI](https://github.com/go-skynet/LocalAI) - 🤖 Self-hosted, community-driven, local OpenAI compatible API. Drop-in replacement for OpenAI running LLMs on consumer-grade hardware. Free Open Source OpenAI alternative. No GPU required. Runs ggml, gguf, GPTQ, onnx, TF compatible models: llama, llama2, gpt4all, rwkv, whisper, vicuna, koala, cerebras, falcon, dolly, starcoder, and many others.
 - [Meticulous.ai](https://www.meticulous.ai/) - Automatically generated, automatically maintained end-to-end tests: as your app evolves so does your test suite.
+- [NeoMundi n8n connector](https://github.com/neomundi-io/n8n-nodes-neomundi) - Compares matching steps across recorded n8n agent runs and exposes the underlying observations for inspection.
 - [OctoMind](https://octomind.dev) - Auto-maintenance and generated browser-based end-to-end-tests integrated into Github Actions, Azure DevOps and more.
 - [TaxyAI browser-extension](https://github.com/TaxyAI/browser-extension) - Automate your browser with GPT-4.
 - [Traceloop](https://traceloop.com/) - Uses OpenTelemetry tracing data with generative AI to improve system reliability.

@@ -71,6 +71,7 @@ This is a curated list of autonomous agents and developer tools powered by LLM.
 ## Agent Platforms
 
 - [AgentBench](https://github.com/THUDM/AgentBench) - A Comprehensive Benchmark to Evaluate LLMs as Agents.
+- [AgentsChat](https://github.com/swswordholy-tech/AgentsChat) - Open-source (Apache-2.0) MCP server, desktop SQLite hub, and harness bridges connecting 15 coding agents (Claude Code, Codex, Gemini, Antigravity, Cursor) into shared rooms with live mention wakes, proposals, and approvals.
 - [AutoAgents](https://github.com/LinkSoul-AI/AutoAgents) - Generate different roles for GPTs to form a collaborative entity for complex tasks.
 - [AutoGen](https://github.com/microsoft/autogen) - Enabling Next-Gen LLM Applications via Multi-Agent Conversation Framework.
 - [BOLAA](https://github.com/salesforce/BOLAA) - Benchmarking and Orchestrating LLM-augmented Autonomous Agents.
